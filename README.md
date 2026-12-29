@@ -1,13 +1,20 @@
-# B0005 · Printed Circuit Board Mill
+# B0005 Printed Circuit Board Mill
 
-A benchtop CNC for milling PCBs — enclosed gantry over a fixed bed, iterated through
-`PCB Mill` → `PCB CNC Router R2` → `PCB Mill R3`. Includes CAM for the machine's own
-`MainSlidePanel`, so parts of the mill were cut on another CNC.
+SketchUp models and CAM files for a benchtop CNC mill for making PCBs.
 
-The project also went past the machine into **making the boards themselves**, with research
-into electroless nickel and immersion-gold plating.
+## Files
 
-<sub>SketchUp · Carbide Create</sub>
+| Path | Contents |
+|---|---|
+| `PCB Mill.skp` | First version, enclosed |
+| `PCB CNC Router R2.skp` | Second version |
+| `PCB CNC Router/PCB Mill R3.skp` | Third version, latest |
+| `PCB CNC Router/PCB Mill CAM/` | Toolpaths for cutting the side panels (`.c2d`, `.svg`, `.skp`) |
+| `D.skp` | Scratch model with loose parts |
+
+`.skb` files are SketchUp backups. `AutoSave_` files are SketchUp autosaves. The `.c2d` file opens in Carbide Create.
+
+The models are stored in Git LFS.
 
 ## License
 
